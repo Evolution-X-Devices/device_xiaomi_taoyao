@@ -46,3 +46,7 @@ allow platform_app vendor_file:dir watch;
 allow platform_app vendor_camera_sensor_prop:file { getattr open read map };
 allow platform_app vendor_qdsp_device:chr_file { open read write ioctl };
 allow platform_app vendor_xdsp_device:chr_file { open read write ioctl };
+
+# CPU info (config_cpuTempSensor)
+allow platform_app sysfs_thermal:dir search;
+allow platform_app sysfs_thermal:{ file lnk_file } r_file_perms;
