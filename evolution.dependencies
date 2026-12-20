@@ -18,7 +18,7 @@
     "repository": "taoyao-labs/kernel_xiaomi_taoyao",
     "target_path": "kernel/xiaomi/taoyao",
     "remote": "github-non-los",
-    "branch": "lineage-24.0"
+    "branch": "arunika"
   },
   {
     "repository": "skglab-dev/device_xiaomi_taoyao-camera",
@@ -42,12 +42,11 @@
     "repository": "swiitch-OFF-Lab/hardware_dolby",
     "target_path": "hardware/dolby",
     "remote": "github-non-los",
-    "branch": "Dolby-Vision-2.0"
+    "branch": "sony-A17"
   },
   {
-    "repository": "skglab-dev/packages_apps_LunarisDolby",
+    "repository": "packages_apps_LunarisDolby",
     "target_path": "packages/apps/LunarisDolby",
-    "remote": "github-non-los",
-    "branch": "16.0"
+    "branch": "cnb"
   }
 ]
