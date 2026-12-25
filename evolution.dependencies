@@ -2,7 +2,7 @@
   {
     "repository": "device_xiaomi_taoyao",
     "target_path": "device/xiaomi/taoyao",
-    "branch": "lineage-23.2"
+    "branch": "bka"
   },
   {
     "repository": "vendor_xiaomi_taoyao",
@@ -44,9 +44,4 @@
     "remote": "github-non-los",
     "branch": "sony-A17"
   },
-  {
-    "repository": "packages_apps_LunarisDolby",
-    "target_path": "packages/apps/LunarisDolby",
-    "branch": "cnb"
-  }
 ]
